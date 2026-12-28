@@ -1,0 +1,15 @@
+{
+  "packageType": "mods",
+  "appName": "My Website TV",
+  "websiteURL": "https://flixer.gd/",
+  "serviceFile": "service.js",
+  "main": "inject.js",
+  "keys": [
+    { "name": "Up", "code": 38 },
+    { "name": "Down", "code": 40 },
+    { "name": "Left", "code": 37 },
+    { "name": "Right", "code": 39 },
+    { "name": "Enter", "code": 13 },
+    { "name": "Back", "code": 461 }
+  ]
+}
